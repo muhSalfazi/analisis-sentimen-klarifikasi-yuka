@@ -1,0 +1,29 @@
+# Core Dependencies
+pandas==2.3.3
+numpy==2.4.0
+
+# Visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+wordcloud==1.9.5
+
+# Machine Learning & NLP
+scikit-learn==1.6.1
+transformers==4.48.3
+torch==2.6.1
+sentencepiece==0.2.0
+
+# API & Environment
+google-api-python-client==2.187.0
+python-dotenv==1.2.1
+
+# Text Processing
+nltk==3.9.1
+Sastrawi==1.2.0
+
+# Progress Bar
+tqdm==4.67.2
+
+# Jupyter
+ipykernel==6.29.5
+ipywidgets==8.1.5
