@@ -49,42 +49,13 @@ Video klarifikasi ini mendapat respons yang cenderung **netral** dari netizen, d
   - 🧮 Naive Bayes (TF-IDF + ML)
   
 
-## Output Files
-
-Setelah menjalankan analisis, akan dihasilkan:
-
-### Data Files:
-- `sentiment_results_ensemble.csv` - Data lengkap dengan hasil semua algoritma
-- `sentiment_summary.csv` - Ringkasan statistik per sentimen
-- `comments.csv` - Data mentah komentar dari YouTube
-
-## ⚙️ Ensemble Method
-
-**Weighted Voting:**
-- RoBERTa: 50%
-- Naive Bayes: 30%
-- Lexicon: 20%
-
-Final sentiment dipilih berdasarkan weighted confidence score tertinggi.
-
 ## 📈 Model Performance
 
 - **Agreement Rate:** 70-85% antara RoBERTa dan Naive Bayes
 - **Average Confidence:** 60-80%
-- **Processing Speed:** ~2-5 detik per komentar (CPU)
-
-## 🛠️ Requirements
-
-- Python 3.12+
-- pandas, numpy
-- transformers, torch
-- scikit-learn
-- matplotlib, seaborn, wordcloud
-- YouTube Data API v3
+- **Processing Speed:** ~2-5 detik per komentar 
 
 ## 📝 Notes
-
-- Model optimized untuk **CPU** (tidak perlu GPU)
 - IndoRoBERTa model: `w11wo/indonesian-roberta-base-sentiment-classifier`
 - Lexicon dictionary: Custom Indonesian sentiment words
 - Naive Bayes: Trained on high-confidence RoBERTa predictions
